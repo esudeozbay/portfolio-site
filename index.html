@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sude Özbay | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <div class="logo">Sude Özbay</div>
+    <ul>
+        <li onclick="showPage('home')">Ana Sayfa</li>
+        <li onclick="showPage('about')">Hakkımda</li>
+        <li onclick="showPage('experience')">Deneyimler</li>
+        <li onclick="showPage('services')">Hizmetler</li>
+        <li onclick="showPage('projects')">Projelerim</li>
+        <li onclick="showPage('contact')">İletişim</li>
+    </ul>
+</nav>
+
+<section id="home" class="page active">
+    <div class="hero">
+        <div class="photo">
+            <img src="profile.jpeg" alt="Sude Özbay">
+        </div>
+
+        <div class="hero-text">
+            <h4>Merhaba, ben</h4>
+            <h1>Sude</h1>
+            <h3>Full Stack Developer</h3>
+            <p>Modern teknolojilerle performanslı web uygulamaları tasarlayan, frontend ve backend süreçlerinin tamamına hakim bir full-stack geliştiriciyim.</p>
+            <div class="hero-buttons">
+    <a href="eminesudeozbaycv.pdf" class="cv-button">Download CV</a>
+
+    <a href="https://instagram.com/sudeozbay0"
+       target="_blank"
+       class="cv-button">
+       Instagram
+    </a>
+</div>
+
+        </div>
+    </div>
+</section>
+
+<section id="about" class="page">
+    <h2>Hakkımda</h2>
+
+
+    <p>
+        Ben Sude Özbay. 2001 yılında İstanbul'da doğdum. Fatih Sultan Mehmet Vakıf Üniversitesi Hukuk Fakültesi'nden 2024 yılında mezun oldum. 
+        2022 yılında ÇAP programı ile bilgisayar mühendisliği bölümünü kazandım. Yazılım geliştirme alanında kendimi sürekli geliştirmeye çalışıyorum. 
+        Frontend ve Backend teknolojilerine ilgi duyuyorum ve bu alanda kariyer yapmayı hedefliyorum. 
+        Şu anda Tekpark Bilişim'de stajyer olarak çalışmaktayım.
+        <div class="education">
+    <h3>Eğitim</h3>
+
+    <div class="edu-item">
+        <span class="edu-date">2015 – 2019</span>
+        <div class="edu-content">
+            <h4>Nişantaşı Nuri Akın Anadolu Lisesi</h4>
+        </div>
+    </div>
+
+    <div class="edu-item">
+        <span class="edu-date">2020 – 2024</span>
+        <div class="edu-content">
+            <h4>Fatih Sultan Mehmet Vakıf Üniversitesi</h4>
+            <p>Hukuk Fakültesi</p>
+        </div>
+    </div>
+
+    <div class="edu-item">
+        <span class="edu-date">2022 – 2026</span>
+        <div class="edu-content">
+            <h4>Fatih Sultan Mehmet Vakıf Üniversitesi</h4>
+            <p>Bilgisayar Mühendisliği</p>
+        </div>
+    </div>
+
+    <div class="edu-item">
+        <span class="edu-date">2023 – …</span>
+        <div class="edu-content">
+            <h4>İstanbul Medeniyet Üniversitesi</h4>
+            <p>Özel Hukuk A.B.D – Bilişim Hukuku (Tezli YL)</p>
+        </div>
+    </div>
+    
+</div>
+
+    </p>
+</section>
+<section id="experience" class="page">
+    <h2>Deneyimler</h2>
+
+    <div class="experience">
+        <div class="exp-item">
+            <span class="exp-date">Temmuz – Eylül 2025</span>
+            <div class="exp-content">
+                <h4>İSKİ</h4>
+                <p>Yazılım Geliştirme Departmanı</p>
+            </div>
+        </div>
+
+        <div class="exp-item">
+            <span class="exp-date">Eylül 2025</span>
+            <div class="exp-content">
+                <h4>C2B Bilişim</h4>
+                <p>Yazılım Departmanı</p>
+            </div>
+        </div>
+
+        <div class="exp-item">
+            <span class="exp-date">Ocak 2026</span>
+            <div class="exp-content">
+                <h4>Tekpark Bilişim Teknolojileri</h4>
+                <p>Yazılım Stajyeri</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<section id="services" class="page">
+    <h2>Hizmetler</h2>
+    <div class="cards">
+        <div class="card">
+            <img src="web.avif" alt="Web Design" class="service-icon">
+            <br>Web Design
+        </div>
+        <div class="card">
+            <img src="front.webp" alt="Frontend" class="service-icon">
+            <br>Frontend Development
+        </div>
+        <div class="card">
+            <img src="ui.webp" alt="UI/UX" class="service-icon">
+            <br>UI / UX
+        </div>
+        <div class="card">
+            <img src="backend.jpg" alt="Backend" class="service-icon">
+            <br>Backend & API Yönetimi
+        </div>
+        <div class="card">
+            <img src="full.jpg" alt="Full Stack" class="service-icon">
+            <br>Uçtan Uca Çözümler
+        </div>
+    </div>
+</section>
+<section id="projects" class="page">
+    <h2>Projelerim</h2>
+    <div class="projects-grid">
+        <div class="project-card">
+            <div class="project-image">
+                <img src="pacman.png" alt="Pacman Projesi">
+            </div>
+            <div class="project-info">
+                <h3>Pacman</h3>
+                <p><strong>Python</strong> ile geliştirilmiş, klasik arcade mekaniklerine sahip interaktif oyun projesi.</p>
+            </div>
+        </div>
+
+       <div class="project-card">
+    <div class="project-image">
+        <img src="tavla.png" alt="Tavla Projesi">
+    </div>
+    <div class="project-info">
+        <h3>Online Tavla</h3>
+        <p><strong>Client-Server</strong> mimarisiyle geliştirilmiş, Socket.io kullanılarak gerçek zamanlı hamle takibi ve oyuncu eşleşmesi sağlayan multiplayer oyun projesi.</p>
+    </div>
+</div>
+
+        <div class="project-card">
+            <div class="project-image">
+                <img src="trendstore.png" alt="Trend Store Projesi">
+            </div>
+            <div class="project-info">
+                <h3>Trend Store</h3>
+                <p><strong>Full Stack</strong> teknolojiler kullanılarak hazırlanan modern bir e-ticaret platformu simülasyonu.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="contact" class="page">
+    <h2>İletişim</h2>
+    <div class="contact-container">
+        <p>Projeleriniz veya iş birlikleri için benimle iletişime geçebilirsiniz.</p>
+        <p><strong>Email:</strong> eminesudeozbay@gmail.com</p>
+        <p>
+            <a href="https://www.linkedin.com/in/eminesudeozbay/" target="_blank">
+                LinkedIn Profilimi Görüntüle
+            </a>
+        </p>
+    </div>
+</section>
+<script src="script.js"></script>
+</body>
+</html>
