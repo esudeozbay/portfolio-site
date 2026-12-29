@@ -467,6 +467,184 @@ h2::after {
 }
 
 
+/* ================= MOBILE RESPONSIVE DESIGN ================= */
+
+@media (max-width: 600px) {
+
+    html, body {
+        width: 100%;
+        overflow-x: hidden;
+    }
+
+    nav {
+        width: 94%;
+        top: 10px;
+        padding: 12px 14px;
+        flex-direction: column;
+        gap: 10px;
+        border-radius: 22px;
+    }
+
+    .logo {
+        font-size: 19px;
+    }
+
+    nav ul {
+        width: 100%;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px 14px;
+    }
+
+    nav li {
+        font-size: 10px;
+        letter-spacing: 0.3px;
+    }
+
+    .page {
+        width: 100%;
+        padding: 145px 5% 50px;
+        min-height: 100vh;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        gap: 30px;
+    }
+
+    .hero-text {
+        width: 100%;
+    }
+
+    .hero-text h1 {
+        font-size: clamp(38px, 11vw, 52px);
+        line-height: 1.1;
+        overflow-wrap: anywhere;
+    }
+
+    .hero-text h3 {
+        font-size: 11px;
+        letter-spacing: 2px;
+    }
+
+    .hero-text p {
+        font-size: 15px;
+        margin: 15px auto 25px;
+    }
+
+    .photo img {
+        width: min(70vw, 250px);
+        height: auto;
+        aspect-ratio: 7 / 9;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .cv-button {
+        padding: 12px 20px;
+        font-size: 12px;
+    }
+
+    h2 {
+        font-size: 34px;
+        margin-bottom: 25px;
+    }
+
+    h2::after {
+        width: 20px;
+        height: 20px;
+        right: -25px;
+    }
+
+    #about p {
+        font-size: 15px;
+        padding: 22px;
+        border-radius: 20px;
+    }
+
+    .education,
+    .experience,
+    .contact-container {
+        padding: 22px;
+        margin-top: 25px;
+        border-radius: 20px;
+    }
+
+    .education h3 {
+        font-size: 25px;
+    }
+
+    .edu-item,
+    .exp-item {
+        flex-direction: column;
+        gap: 8px;
+        padding: 18px 0 18px 18px;
+    }
+
+    .edu-date,
+    .exp-date {
+        min-width: 0;
+        font-size: 13px;
+    }
+
+    .edu-content h4,
+    .exp-content h4 {
+        font-size: 16px;
+    }
+
+    .edu-content p,
+    .exp-content p {
+        font-size: 14px;
+    }
+
+    .cards,
+    .projects-grid {
+        grid-template-columns: 1fr;
+        gap: 22px;
+        margin-top: 25px;
+    }
+
+    .card {
+        padding: 30px 20px;
+        font-size: 16px;
+    }
+
+    .service-icon {
+        width: 110px;
+        height: 110px;
+    }
+
+    .project-info {
+        padding: 20px;
+    }
+
+    .project-info h3 {
+        font-size: 21px;
+    }
+
+    .project-info p {
+        font-size: 14px;
+    }
+
+    .contact-container {
+        font-size: 15px;
+        overflow-wrap: anywhere;
+    }
+
+    .contact-container p {
+        font-size: 15px;
+    }
+
+    .contact-container a {
+        overflow-wrap: anywhere;
+    }
+}
+
 .instagram-btn:hover {
     transform: translateY(-2px);
     box-shadow: 0 8px 20px rgba(221, 42, 123, 0.4);
